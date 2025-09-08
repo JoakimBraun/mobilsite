@@ -1,0 +1,118 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*************** Font ********************/
+@font-face {
+  font-family: "antic_didoneregular";
+  src: url("fonts/anticdidone-regular-webfont.woff2") format("woff2"),
+    url("fonts/anticdidone-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+/*************** Brug af farver *****************/
+
+.color1 {
+  color: #f2bd78;
+}
+.color2 {
+  color: brown;
+}
+
+/*************** Style af tekst *****************/
+ul {
+  font-family: "Exo 2", sans-serif;
+  font-size: 1.2rem;
+  font-weight: bolder;
+  padding-left: 50px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+li {
+  padding-bottom: 5px;
+}
+
+h1 {
+  font-family: "Exo 2", sans-serif;
+  font-size: 3rem;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+h2 {
+  font-family: "antic_didoneregular", serif;
+  font-weight: bolder;
+  font-size: 2rem;
+}
+
+h3 {
+  font-family: "antic_didoneregular";
+  font-weight: bolder;
+  font-size: 1.5rem;
+}
+
+p {
+  font-family: "Raleway", sans-serif;
+  font-size: 1.2rem;
+  margin-block: 1rem;
+  text-wrap: pretty;
+}
+
+a {
+  font-family: "Raleway", sans-serif;
+  font-size: 1.2rem;
+}
+
+dl {
+  font-family: "Raleway", sans-serif;
+}
+dd {
+  margin-bottom: 1rem;
+  background-color: #e2f5ff;
+}
+dt {
+  background-color: #e2f5ff;
+}
+
+footer {
+  font-family: "Raleway", sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/*********** andet **********/
+main {
+  padding: 20px;
+  background-color: #d6eeff;
+}
+
+header {
+  background-color: #8ea7ca;
+}
+
+img {
+  padding-top: 5px;
+  padding-bottom: 50px;
+}
+.min_computer {
+  padding-bottom: 20px;
+}
+.computer {
+  padding-bottom: 50px;
+}
+
+footer {
+  padding: 10px;
+  padding-left: 30px;
+
+  background-color: #b4cbe9;
+}
